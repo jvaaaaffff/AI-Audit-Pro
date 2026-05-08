@@ -1,0 +1,436 @@
+{
+  "reports": [
+    {
+      "input": {
+        "tools": [
+          {
+            "id": "17781297825170gomd",
+            "name": "Cursor",
+            "plan": "Enterprise",
+            "seats": 1,
+            "spend": 20
+          },
+          {
+            "id": "1778129782517bpuim",
+            "name": "GitHub Copilot",
+            "plan": "Business",
+            "seats": 1,
+            "spend": 1490
+          },
+          {
+            "id": "1778129782518w3yl0",
+            "name": "ChatGPT",
+            "plan": "Pro",
+            "seats": 1,
+            "spend": 890
+          },
+          {
+            "id": "1778129783672wn6wx",
+            "name": "OpenAI API",
+            "plan": "Team",
+            "seats": 1,
+            "spend": 2320
+          },
+          {
+            "id": "17781297836732k6g3",
+            "name": "Anthropic API",
+            "plan": "Team",
+            "seats": 1,
+            "spend": 2320
+          }
+        ],
+        "companySize": "11-50",
+        "useCase": "Coding"
+      },
+      "result": {
+        "toolAudits": [
+          {
+            "id": "17781297825170gomd",
+            "name": "Cursor",
+            "plan": "Enterprise",
+            "seats": 1,
+            "spend": 20,
+            "recommendedAction": "Keep current plan",
+            "reason": "Your plan fits your stated team size and use case.",
+            "savings": 0,
+            "status": "Optimal"
+          },
+          {
+            "id": "1778129782517bpuim",
+            "name": "GitHub Copilot",
+            "plan": "Business",
+            "seats": 1,
+            "spend": 1490,
+            "recommendedAction": "Use Copilot Individual",
+            "reason": "The org plan only pays off when you need centralized billing, policy controls, or enterprise security features.",
+            "savings": 9,
+            "status": "Optimize"
+          },
+          {
+            "id": "1778129782518w3yl0",
+            "name": "ChatGPT",
+            "plan": "Pro",
+            "seats": 1,
+            "spend": 890,
+            "recommendedAction": "Keep current plan",
+            "reason": "Your plan fits your stated team size and use case.",
+            "savings": 0,
+            "status": "Optimal"
+          },
+          {
+            "id": "1778129783672wn6wx",
+            "name": "OpenAI API",
+            "plan": "Team",
+            "seats": 1,
+            "spend": 2320,
+            "recommendedAction": "Source discounted infrastructure credits",
+            "reason": "At this spend level, credits and committed-volume negotiations can unlock immediate savings without changing the workflow.",
+            "savings": 464,
+            "status": "Review"
+          },
+          {
+            "id": "17781297836732k6g3",
+            "name": "Anthropic API",
+            "plan": "Team",
+            "seats": 1,
+            "spend": 2320,
+            "recommendedAction": "Source discounted infrastructure credits",
+            "reason": "At this spend level, credits and committed-volume negotiations can unlock immediate savings without changing the workflow.",
+            "savings": 464,
+            "status": "Review"
+          }
+        ],
+        "monthlySavings": 937,
+        "annualSavings": 11244,
+        "totalSpend": 7040,
+        "summary": "Your 5-tool stack has clear optimization opportunities. The strongest savings come from right-sizing org plans and reducing retail API spend."
+      },
+      "id": "7e133a72-e0f8-4a9b-93c9-e21bbc1a6ebc",
+      "createdAt": "2026-05-07T05:00:32.780Z"
+    },
+    {
+      "input": {
+        "tools": [
+          {
+            "id": "17781297825170gomd",
+            "name": "Cursor",
+            "plan": "Enterprise",
+            "seats": 1,
+            "spend": 20
+          },
+          {
+            "id": "1778129782517bpuim",
+            "name": "GitHub Copilot",
+            "plan": "Business",
+            "seats": 1,
+            "spend": 1490
+          },
+          {
+            "id": "1778129782518w3yl0",
+            "name": "ChatGPT",
+            "plan": "Pro",
+            "seats": 1,
+            "spend": 890
+          },
+          {
+            "id": "1778129783672wn6wx",
+            "name": "OpenAI API",
+            "plan": "Team",
+            "seats": 1,
+            "spend": 2320
+          },
+          {
+            "id": "17781297836732k6g3",
+            "name": "Anthropic API",
+            "plan": "Team",
+            "seats": 1,
+            "spend": 2320
+          }
+        ],
+        "companySize": "11-50",
+        "useCase": "Coding"
+      },
+      "result": {
+        "toolAudits": [
+          {
+            "id": "17781297825170gomd",
+            "name": "Cursor",
+            "plan": "Enterprise",
+            "seats": 1,
+            "spend": 20,
+            "recommendedAction": "Keep current plan",
+            "reason": "Your plan fits your stated team size and use case.",
+            "savings": 0,
+            "status": "Optimal"
+          },
+          {
+            "id": "1778129782517bpuim",
+            "name": "GitHub Copilot",
+            "plan": "Business",
+            "seats": 1,
+            "spend": 1490,
+            "recommendedAction": "Use Copilot Individual",
+            "reason": "The org plan only pays off when you need centralized billing, policy controls, or enterprise security features.",
+            "savings": 9,
+            "status": "Optimize"
+          },
+          {
+            "id": "1778129782518w3yl0",
+            "name": "ChatGPT",
+            "plan": "Pro",
+            "seats": 1,
+            "spend": 890,
+            "recommendedAction": "Keep current plan",
+            "reason": "Your plan fits your stated team size and use case.",
+            "savings": 0,
+            "status": "Optimal"
+          },
+          {
+            "id": "1778129783672wn6wx",
+            "name": "OpenAI API",
+            "plan": "Team",
+            "seats": 1,
+            "spend": 2320,
+            "recommendedAction": "Source discounted infrastructure credits",
+            "reason": "At this spend level, credits and committed-volume negotiations can unlock immediate savings without changing the workflow.",
+            "savings": 464,
+            "status": "Review"
+          },
+          {
+            "id": "17781297836732k6g3",
+            "name": "Anthropic API",
+            "plan": "Team",
+            "seats": 1,
+            "spend": 2320,
+            "recommendedAction": "Source discounted infrastructure credits",
+            "reason": "At this spend level, credits and committed-volume negotiations can unlock immediate savings without changing the workflow.",
+            "savings": 464,
+            "status": "Review"
+          }
+        ],
+        "monthlySavings": 937,
+        "annualSavings": 11244,
+        "totalSpend": 7040,
+        "summary": "Your 5-tool stack has clear optimization opportunities. The strongest savings come from right-sizing org plans and reducing retail API spend."
+      },
+      "id": "7fd118dd-faf3-4dbf-904c-2305c6bfb798",
+      "createdAt": "2026-05-07T05:00:32.773Z"
+    },
+    {
+      "input": {
+        "tools": [
+          {
+            "id": "17781297825170gomd",
+            "name": "Cursor",
+            "plan": "Enterprise",
+            "seats": 1,
+            "spend": 20
+          },
+          {
+            "id": "1778129782517bpuim",
+            "name": "GitHub Copilot",
+            "plan": "Business",
+            "seats": 1,
+            "spend": 1490
+          },
+          {
+            "id": "1778129782518w3yl0",
+            "name": "ChatGPT",
+            "plan": "Pro",
+            "seats": 1,
+            "spend": 890
+          },
+          {
+            "id": "1778129783672wn6wx",
+            "name": "OpenAI API",
+            "plan": "Team",
+            "seats": 1,
+            "spend": 2320
+          },
+          {
+            "id": "17781297836732k6g3",
+            "name": "Anthropic API",
+            "plan": "Team",
+            "seats": 1,
+            "spend": 2320
+          }
+        ],
+        "companySize": "11-50",
+        "useCase": "Coding"
+      },
+      "result": {
+        "toolAudits": [
+          {
+            "id": "17781297825170gomd",
+            "name": "Cursor",
+            "plan": "Enterprise",
+            "seats": 1,
+            "spend": 20,
+            "recommendedAction": "Keep current plan",
+            "reason": "Your plan fits your stated team size and use case.",
+            "savings": 0,
+            "status": "Optimal"
+          },
+          {
+            "id": "1778129782517bpuim",
+            "name": "GitHub Copilot",
+            "plan": "Business",
+            "seats": 1,
+            "spend": 1490,
+            "recommendedAction": "Use Copilot Individual",
+            "reason": "The org plan only pays off when you need centralized billing, policy controls, or enterprise security features.",
+            "savings": 9,
+            "status": "Optimize"
+          },
+          {
+            "id": "1778129782518w3yl0",
+            "name": "ChatGPT",
+            "plan": "Pro",
+            "seats": 1,
+            "spend": 890,
+            "recommendedAction": "Keep current plan",
+            "reason": "Your plan fits your stated team size and use case.",
+            "savings": 0,
+            "status": "Optimal"
+          },
+          {
+            "id": "1778129783672wn6wx",
+            "name": "OpenAI API",
+            "plan": "Team",
+            "seats": 1,
+            "spend": 2320,
+            "recommendedAction": "Source discounted infrastructure credits",
+            "reason": "At this spend level, credits and committed-volume negotiations can unlock immediate savings without changing the workflow.",
+            "savings": 464,
+            "status": "Review"
+          },
+          {
+            "id": "17781297836732k6g3",
+            "name": "Anthropic API",
+            "plan": "Team",
+            "seats": 1,
+            "spend": 2320,
+            "recommendedAction": "Source discounted infrastructure credits",
+            "reason": "At this spend level, credits and committed-volume negotiations can unlock immediate savings without changing the workflow.",
+            "savings": 464,
+            "status": "Review"
+          }
+        ],
+        "monthlySavings": 937,
+        "annualSavings": 11244,
+        "totalSpend": 7040,
+        "summary": "Your 5-tool stack has clear optimization opportunities. The strongest savings come from right-sizing org plans and reducing retail API spend."
+      },
+      "id": "88493e67-df52-4f72-b59d-215427cbe1e4",
+      "createdAt": "2026-05-07T05:00:30.225Z"
+    },
+    {
+      "input": {
+        "tools": [
+          {
+            "id": "17781297825170gomd",
+            "name": "Cursor",
+            "plan": "Enterprise",
+            "seats": 1,
+            "spend": 20
+          },
+          {
+            "id": "1778129782517bpuim",
+            "name": "GitHub Copilot",
+            "plan": "Business",
+            "seats": 1,
+            "spend": 1490
+          },
+          {
+            "id": "1778129782518w3yl0",
+            "name": "ChatGPT",
+            "plan": "Pro",
+            "seats": 1,
+            "spend": 890
+          },
+          {
+            "id": "1778129783672wn6wx",
+            "name": "OpenAI API",
+            "plan": "Team",
+            "seats": 1,
+            "spend": 2320
+          },
+          {
+            "id": "17781297836732k6g3",
+            "name": "Anthropic API",
+            "plan": "Team",
+            "seats": 1,
+            "spend": 2320
+          }
+        ],
+        "companySize": "11-50",
+        "useCase": "Coding"
+      },
+      "result": {
+        "toolAudits": [
+          {
+            "id": "17781297825170gomd",
+            "name": "Cursor",
+            "plan": "Enterprise",
+            "seats": 1,
+            "spend": 20,
+            "recommendedAction": "Keep current plan",
+            "reason": "Your plan fits your stated team size and use case.",
+            "savings": 0,
+            "status": "Optimal"
+          },
+          {
+            "id": "1778129782517bpuim",
+            "name": "GitHub Copilot",
+            "plan": "Business",
+            "seats": 1,
+            "spend": 1490,
+            "recommendedAction": "Use Copilot Individual",
+            "reason": "The org plan only pays off when you need centralized billing, policy controls, or enterprise security features.",
+            "savings": 9,
+            "status": "Optimize"
+          },
+          {
+            "id": "1778129782518w3yl0",
+            "name": "ChatGPT",
+            "plan": "Pro",
+            "seats": 1,
+            "spend": 890,
+            "recommendedAction": "Keep current plan",
+            "reason": "Your plan fits your stated team size and use case.",
+            "savings": 0,
+            "status": "Optimal"
+          },
+          {
+            "id": "1778129783672wn6wx",
+            "name": "OpenAI API",
+            "plan": "Team",
+            "seats": 1,
+            "spend": 2320,
+            "recommendedAction": "Source discounted infrastructure credits",
+            "reason": "At this spend level, credits and committed-volume negotiations can unlock immediate savings without changing the workflow.",
+            "savings": 464,
+            "status": "Review"
+          },
+          {
+            "id": "17781297836732k6g3",
+            "name": "Anthropic API",
+            "plan": "Team",
+            "seats": 1,
+            "spend": 2320,
+            "recommendedAction": "Source discounted infrastructure credits",
+            "reason": "At this spend level, credits and committed-volume negotiations can unlock immediate savings without changing the workflow.",
+            "savings": 464,
+            "status": "Review"
+          }
+        ],
+        "monthlySavings": 937,
+        "annualSavings": 11244,
+        "totalSpend": 7040,
+        "summary": "Your 5-tool stack has clear optimization opportunities. The strongest savings come from right-sizing org plans and reducing retail API spend."
+      },
+      "id": "82735370-5e24-4875-8c31-c7019625c791",
+      "createdAt": "2026-05-07T04:56:52.762Z"
+    }
+  ]
+}

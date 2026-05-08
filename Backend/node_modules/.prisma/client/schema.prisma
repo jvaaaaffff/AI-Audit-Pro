@@ -1,0 +1,28 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Report {
+  id        String   @id @default(uuid())
+  createdAt DateTime @default(now())
+  // SQLite does not support native Json in some Prisma versions; store as stringified JSON
+  input     String
+  result    String
+  lead      Lead?
+}
+
+model Lead {
+  id        String   @id @default(uuid())
+  email     String
+  company   String?
+  role      String?
+  teamSize  String?
+  createdAt DateTime @default(now())
+  reportId  String   @unique
+  report    Report   @relation(fields: [reportId], references: [id])
+}

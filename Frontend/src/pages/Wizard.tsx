@@ -165,7 +165,7 @@ export default function Wizard() {
                       </button>
                     </div>
 
-                    <div className="bg-slate-50/50 dark:bg-slate-900/20 border border-slate-100 dark:border-slate-800 rounded-xl p-2 min-h-[120px]">
+                    <div className="bg-slate-50/50 dark:bg-slate-900/20 border border-slate-100 dark:border-slate-800 rounded-xl p-2 min-h-30">
                       {tools.length > 0 ? (
                         <div className="space-y-2">
                           <AnimatePresence>
@@ -342,7 +342,7 @@ export default function Wizard() {
               <Button variant="outline" onClick={handleBack} disabled={step === 3}>
                 Back
               </Button>
-              <Button onClick={handleNext} disabled={step === 3} className="bg-blue-600 hover:bg-blue-700 text-white min-w-[120px]">
+              <Button onClick={handleNext} disabled={step === 3} className="bg-blue-600 hover:bg-blue-700 text-white min-w-30">
                 {step === 2 ? 'Analyze Results' : step === 3 ? 'Finish' : 'Next Step'}
               </Button>
             </div>
