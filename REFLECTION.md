@@ -79,7 +79,7 @@ Claude suggested using `async/await` with `Promise.all()` for parallel API calls
 ## 5. Self-rating on a 1–10 scale for each
 
 **Discipline: 8/10**
-- Reason: Started early (Day 1), committed work across all 7 days, didn't cram on weekends. DEVLOG is honest (includes the bug, the reversal, the learnings). One minor slip: took a 2-hour break on Day 4 for optimization work that wasn't strictly necessary, but it improved Lighthouse scores.
+- Reason: Started early (Day 1), committed work across all 3 days, didn't cram on weekends. DEVLOG is honest (includes the bug, the reversal, the learnings). One minor slip: took a 2-hour break on Day 2 for optimization work that wasn't strictly necessary, but it improved Lighthouse scores.
 
 **Code quality: 8/10**
 - Reason: Code is readable, types are used well (TypeScript everywhere), abstractions are sensible (auditEngine.ts is isolated, tests pass). Audit logic is defensible. One weakness: the Dashboard component is 500+ lines; could split into smaller components.

@@ -145,7 +145,7 @@ Scores are optimized via:
 ## Documentation
 
 - [ARCHITECTURE.md](./ARCHITECTURE.md) — System design, data flow, stack rationale
-- [DEVLOG.md](./DEVLOG.md) — 7-day development log with decisions and learnings
+- [DEVLOG.md](./DEVLOG.md) — 3-day development log with decisions and learnings
 - [REFLECTION.md](./REFLECTION.md) — Post-mortem: bugs, reversals, AI usage, self-rating
 - [PRICING_DATA.md](./PRICING_DATA.md) — Sourced pricing for all 8 tools (vendor URLs)
 - [PROMPTS.md](./PROMPTS.md) — LLM prompts, iterations tried, and why
